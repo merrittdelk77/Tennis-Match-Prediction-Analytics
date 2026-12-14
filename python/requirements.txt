@@ -1,0 +1,7 @@
+pandas
+numpy
+mysql-connector-python
+scikit-learn
+joblib
+streamlit
+altair
